@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "11739070375",
+    "project_id": "livechatapp-1d1ae",
+    "storage_bucket": "livechatapp-1d1ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11739070375:android:f9999ae11c9e802ce94082",
+        "android_client_info": {
+          "package_name": "com.example.live_chatapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "11739070375-8sonbfaq97sf5dmqm8e24flh6jaij79f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.live_chatapp",
+            "certificate_hash": "85cd3c789bcd9640c6aafff0da74ef97751ef3f4"
+          }
+        },
+        {
+          "client_id": "11739070375-1lcdadipvl1sd1a8b7636hsgle4ip8j2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeVICSOeqLYxcUN_MXui3_Q5S_NnH7Hi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "11739070375-1lcdadipvl1sd1a8b7636hsgle4ip8j2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
